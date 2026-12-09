@@ -1,0 +1,49 @@
+# Python / local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Generated version metadata (script/version.sh)
+/src/version.py
+/build_info.json
+
+# Editor and operating system files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Device databases derived from NXP documents: generated locally (database/README.md)
+/database/*.json
+
+# Local firmware packages (NXP RTD, FatFs archives): licensed, never committed
+/packages/
+
+# User projects, generated firmware and build products
+project/
+*.s32.json
+*_generated_*/
+fatfs_spi_*/
+build/
+build-*/
+cmake-build-*/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+test-s3k344/
+
+# Local credentials and developer settings
+.env
+.env.*
+.aws/
+
+# Maintainer settings for private/publish.sh (personal identity)
+/private/publish.env
